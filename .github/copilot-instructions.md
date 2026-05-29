@@ -92,6 +92,11 @@ When asked to generate a test from a spec file:
 
 When generating, always update the spec file's status header as the final step.
 
+## Git Workflow
+
+- **Never commit or push without explicit user approval.** Always show a summary of changes and wait for a "yes" before running `git commit` or `git push`.
+- Work on feature branches; do not push directly to `main`.
+
 ## Key Conventions
 
 - All tests use TypeScript (`*.spec.ts`). No plain JS.
