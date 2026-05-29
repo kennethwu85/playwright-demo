@@ -1,0 +1,1 @@
+basseUrl: https://manager-alpha.noodoe.com/
